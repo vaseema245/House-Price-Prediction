@@ -1,8 +1,9 @@
-streamlit
+streamlit==1.45.1
 pandas
 numpy
 scikit-learn
+matplotlib
 plotly
 joblib
-catboost
 xgboost
+catboost
