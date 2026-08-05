@@ -113,15 +113,15 @@ def prediction_page(df, model):
     with col1:
         predict = st.button(
             "🔍 Predict Price",
-            width="stretch",
+            use_container_width=True,
         )
 
     with col2:
         reset = st.button(
             "🔄 Reset",
-            width="stretch",
+            use_container_width=True,
         )
-
+        
     if reset:
         st.rerun()
 
