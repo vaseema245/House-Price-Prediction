@@ -71,7 +71,7 @@ def charts_page(df):
 
     st.plotly_chart(
         fig,
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
@@ -111,14 +111,14 @@ def charts_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             property_count,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -165,14 +165,14 @@ def charts_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             status_count,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -222,14 +222,14 @@ def charts_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             bhk_count,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -262,7 +262,7 @@ def charts_page(df):
 
     st.plotly_chart(
         fig,
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
@@ -294,7 +294,7 @@ def charts_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
@@ -343,7 +343,7 @@ def charts_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
@@ -361,7 +361,7 @@ def charts_page(df):
 
         st.dataframe(
             property_price,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -404,14 +404,14 @@ def charts_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             avg_area,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -462,14 +462,14 @@ def charts_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             top_locations,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 

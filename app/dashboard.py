@@ -102,7 +102,7 @@ def dashboard_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
@@ -136,7 +136,7 @@ def dashboard_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     st.divider()
@@ -181,7 +181,7 @@ def dashboard_page(df):
 
     st.plotly_chart(
         fig,
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
@@ -228,7 +228,7 @@ def dashboard_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
@@ -248,7 +248,7 @@ def dashboard_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     st.divider()
@@ -274,7 +274,7 @@ def dashboard_page(df):
 
     st.plotly_chart(
         fig,
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
@@ -313,7 +313,7 @@ def dashboard_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     else:
@@ -339,7 +339,7 @@ def dashboard_page(df):
 
         st.dataframe(
             display_df,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 

@@ -70,7 +70,7 @@ def analytics_page(df):
 
     st.dataframe(
         numeric_df.describe().T,
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
@@ -112,7 +112,7 @@ def analytics_page(df):
 
     st.plotly_chart(
         fig,
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
@@ -141,7 +141,7 @@ def analytics_page(df):
 
     st.plotly_chart(
         fig,
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
@@ -222,14 +222,14 @@ def analytics_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             property_stats,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -289,14 +289,14 @@ def analytics_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             location_stats,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -347,14 +347,14 @@ def analytics_page(df):
 
         st.plotly_chart(
             fig,
-            width="stretch",
+            use_container_width=True,
         )
 
     with right:
 
         st.dataframe(
             bhk_stats,
-            width="stretch",
+            use_container_width=True,
             hide_index=True,
         )
 
@@ -396,7 +396,7 @@ def analytics_page(df):
 
     st.dataframe(
         df,
-        width="stretch",
+        use_container_width=True,
         hide_index=True,
     )
 
@@ -415,7 +415,7 @@ def analytics_page(df):
         data=csv,
         file_name="hyderabad_house_prices.csv",
         mime="text/csv",
-        width="stretch",
+        use_container_width=True,
     )
 
     st.divider()
